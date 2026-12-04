@@ -1,119 +1,106 @@
-Jump,253300195
-Surrender,476176301
-Heat of the Night,1445750991
-Roxanne,1440883524
-Always,1423285054
-Take a Look Around,1440788005
-It's a Hard Life,1440822376
-HELEN KELLER,6813080772
-Shadow Play,1354769980
-Rejoice,1862633596
-God Damn Beautiful,6767571894
-18 and Life,265611290
-Still Counting,1443272739
-Into the Great Wide Open,1440821764
-Get High?,1677323056
-Jumpin' Jack Flash,1440765744
-Underclass Hero,1440766695
-51st State,697134099
-THE DEVIL I KNOW,1773351148
-Good Riddance (Time of Your Life),1159778603
-Gimme All Your Lovin',655184888
-Learn to Fly,278229654
-In Between Days,1440662787
-Pocket,595691746
-Black Hole Sun,1423646241
-Rock You Like a Hurricane,1440784495
-Lost In Translation,6811894387
-Some Might Say,1517519734
-Warriors of the World United,592776079
-Glory Days,203709191
-Raise Your Glass,1728447276
-ACES,6831702309
-Gypsy Road,282106215
-Sex On Fire,290303003
-My Sharona,6545167
-Under Your Scars,1440902769
-Modern Love,926949967
-I Bet You Look Good on the Dancefloor,111153391
-Thunder Love (feat. Phil Collen),6790396797
-Beds Are Burning,288955173
-Runaway,835400782
-Alive,425465319
-Gods Of Rock N Roll (feat. Steve Stevens),1790387608
-Sweet Home Alabama,1440846819
-The Emptiness Machine,1766137051
-Iris,267537169
-Like the Way I Do,1440865830
-The Sidewinder Sleeps Tonite,1422694393
-Watch Over You,1440746893
-Thunderstruck,574051407
-Not Bad for New Jersey,6763344041
-You Took the Words Right Out of My Mouth (Hot Summer Night),991385385
-Crazy Crazy Nights,1451182043
-Song on Fire,1234838377
-Top of the World,253300229
-I Want It All,1440822129
-Black Night,724424979
-I'm Not Okay (I Promise),811747398
-ALL IN MY HEAD,1763330286
-Everything About You,1440912911
-Lake Ontario,6809936921
-Time to Wonder,1195687149
-Last of the American Girls,315611381
-Wicked Game,255078289
-Come Around,1439662804
-Taximann,1445320265
-Good Time,1677322505
-Learning to Fly,1440821514
-Start Me Up,1440812153
-Crying Fire,6766303435
-Same Ol' Situation (S.O.S.),1242687852
-Gentleman of the Year,881932170
-Pour Some Sugar On Me,437348011
-Calvary Drive,6790829586
-Cryin',1440917778
-Times Like These,334812020
-I Want a New Drug,725785113
-Bark at the Moon,192826926
-Dirty Dynamite,584893333
-Born to Run,310730214
-Do Your Worst,1440340688
-Living After Midnight,207346368
-Angels Fall,1440811205
-Welcome to the Jungle,1377813288
-Tonight,1873280360
-Wonderwall,1517447333
-Gifts From The Holy Ghost,1611811083
-Hier kommt Alex,722306827
-Goodbye Angels,1109250848
-Your Mama Don't Dance,715750586
-The Boys of Summer,1440816332
-Flying Blind (feat. Myles Kennedy & The Conspirators),6813140577
-I Want You to Want Me,193204271
-Blind,1440822872
-When You Close Your Eyes,1440782941
-Temple Of Ekur,1586126097
-Temple of Love 1983),1255852577
-Easy Lover,1005850935
-Gave You Everything,1485072435
-Handwritten,1445887231
-High Enough,321975428
-Here She Comes,1890143401
-Bad Reputation,1434146617
-Back to Life,1515775242
-Sweet Sixteen,724348798
-Even Flow,158049842
-Mit 18,153464575
-Oh Love,542874032
-Buddy Holly,1440879325
-Little Lies,202272697
-Before I Die,727165429
+United,207346349
 Punk Rock Song,1485013115
-Run to You,1440813518
+She Hates Me,1450664889
+Bark at the Moon,192826926
+Block Buster!,211691253
+Celebrate Youth,1442637537
+Like the Way I Do,1440865830
+Hey Tonight,1440927038
+God Gave Rock 'N' Roll to You Ii,1440783892
+Australia,257479356
+All You Zombies,288508252
+Not Bad for New Jersey,6763344041
+What's My Age Again?,1440845299
+Shadow of the Day,528975367
+2 Minutes To Midnight,981145792
+Dark Thoughts,1703604228
+Here She Comes,1890143401
+Hold On Loosely,1236801931
+No One Knows,1444416578
+Lady In Black,948176845
+Cold Hard Bitch,2859582
 Who You Callin' Crazy,6820456636
-Jet,1440942055
-The Mountain,1337775372
-I Alone,1440716643
-Ist da jemand?,1476835860
-Dancing in the Dark,203709340
+Another One Bites the Dust,1440821740
+Friends and Enemies,1093554544
+Mrs. Robinson,1225275541
+Dance Macabre,1368158534
+Born to Be Wild,1425253292
+The Drug In Me Is You,579836679
+Going Clear,1606211475
+Pride (In the Name of Love),1440729859
+Crying Fire,6766303435
+Come as You Are,1413921156
+Animals,719617259
+Calvary Drive,6790829586
+Live And Let Die,1440896048
+The Traveller (Into The Light),6786070482
+I Wish It Would Rain Down ed),1107820626
+God Damn Beautiful,6767571894
+Rag Doll,1440917493
+Read My Mind,1440864348
+Boys Don't Cry,1440932663
+The Line,1249069032
+I Won't Back Down,1440825623
+Bad to the Bone,716530455
+head over feet,549864747
+Stiff Upper Lip,578510483
+ACES,6831702309
+Born In the U.S.A.,203708455
+Wild Child,1611850616
+A Matter Of Trust,158816305
+Celebrity Skin,1440905808
+Unskinny Bop,715750592
+Tush,882468021
+Tonight,1873280360
+For Whom the Bell Tolls,1440869929
+Kryptonite,1443714857
+Take Me Down,1440939674
+I Love Rock 'N Roll,1434145184
+HELEN KELLER,6813080772
+Let It Rain,158606967
+Over Each Other,1766137055
+Heaven's On Fire,1442457958
+Bohemian Like You,723935505
+Pretty Fly (For a White Guy),1440881518
+Thunder Love (feat. Phil Collen),6790396797
+Flesh for Fantasy,724348595
+Take It Off,319397483
+The Boys Are Back In Town,1440923430
+Geschichte schreiben,1689069648
+Hammer to Fall,1435375499
+Naive,724160600
+Africa,270787384
+Red Flag,160346621
+Hole Hearted,1452855078
+Feel like Home,1439662805
+Caroline,1440651415
+32,1611282283
+Urgent,284531775
+With Arms Wide Open,1440718229
+I Wanna Rock,1225275188
+"Das schlimmste ist, wenn das Bier alle ist",1264074039
+Hot,268993584
+When I Come Around,1160082350
+Lake Ontario,6809936921
+Wanted Dead or Alive,585701786
+The Hills,1603722579
+Edge of Seventeen,219393906
+Perry Mason,192898627
+Lost In Translation,6811894387
+La Grange,1443556254
+Photograph,214403497
+Call Me,716231650
+Shotgun Blues,1586126256
+Talk Dirty to Me,715750443
+Here Without You,1440739980
+Gypsy Road,282106215
+Since You Been Gone,1445099174
+Through Glass,214473041
+Master,1387662533
+The Kids Aren't Alright,1440881625
+Rock You Like a Hurricane,1440784495
+A Kind of Magic,1440822125
+When You Were Young,1440891180
+Flying Blind (feat. Myles Kennedy & The Conspirators),6813140577
+Sweet Child O' Mine,1377813701
+Life Is a Highway,724389622
