@@ -1,112 +1,105 @@
-Burning Heart,271868841
-Down With the Sickness,360726064
-Every Generation Got Its Own Disease,1195687128
-Cum on Feel the Noize,1459276809
-Lavatory Love Machine,1460465329
-HELEN KELLER,6813080772
-Kayleigh,699747991
-Lifestyles of the Rich & Famous,288051955
-Somebody to Love,1440850666
-Time Will Heal,1794563073
-Are You Ready,575998091
-Sharp Dressed Man,655185090
-Bro Hymn,1485042609
-Rockin' In the Free World,135132686
-DANCE WITH ME,1707257679
-ACES,6831702309
-"Another Brick In the Wall, Pt. 2",700054855
-You're All I Have,1440780032
-Radar Love,81667968
-Master,1387662533
-When You Were Young,1440891180
-Who You Callin' Crazy,6820456636
-Metal Health (Bang Your Head),190737658
-Hanging By a Moment,1440788227
-The Memory Remains,1440875773
-Taugenichts,1676474408
-Carry On Wayward Son,355939445
-Get It On,1670614895
-Stand By Me,1517475374
-Tonight,1873280360
-All Star,1440915693
-Modern Love,926949967
-Breaking the Habit,528437026
-Owner of a Lonely Heart,576802190
-Thunder Love (feat. Phil Collen),6790396797
-Wild World,1270576307
-Open Your Eyes,1440631671
-"Once Bitten, Twice Shy",214805044
-"Blue on Black (feat. Kenny Wayne Shepherd, Brantley Gilbert & Brian May)",1454353037
-Flying Blind (feat. Myles Kennedy & The Conspirators),6813140577
-Eye of the Tiger,254685026
-Tell Me Baby,945569013
-The Passenger,723746055
-Friends Will Be Friends,1440822547
-Bark at the Moon,192826926
-If You Want Blood (You've Got It),575998662
-Lovin' Every Minute of It,298192111
-Modern Love,1664275308
-Live Every Moment,194771488
-Dance Dance Dance,1448249793
-Shotgun Blues,1586126256
-Why Don't You Get a Job,1440881849
-Can't Get Enough,318756406
-Not Bad for New Jersey,6763344041
-Dancing With Myself,724348555
-Welcome to the Jungle,1377813288
-God Damn Beautiful,6767571894
-What's My Age Again?,1440845299
-Naive,724160600
-The Game,1781886295
-Zombie,1440745653
-Lost In Translation,6811894387
-Born In the U.S.A.,203708455
-How You Remind Me,214475478
-Mama Weer All Crazee Now,1459290709
-Help,1206598560
-Friday On My Mind,724493476
-You Give Love a Bad Name,1440677667
-Uma Thurman,1440826718
-The Unforgiven II,1440872738
-Up From the Bottom,1801842349
-Wake Me Up When September Ends,207192838
-Don't Look Back In Anger,1517447336
-The final Countdown,196480329
-Calvary Drive,6790829586
-Fertig,153464713
-"The Road to Hell, Pt. 2",79018297
-Pour Some Sugar On Me,437348011
-Every Wild Heart,1440930652
-Ask the Lonely,169004346
-Smooth Criminal,1440762729
-Otherside,947701044
+Big City Nights,735967067
+Hier kommt Alex,722306827
+Hey Tonight,1440927038
+Like a Rolling Stone,1440812663
+Easy Livin',1143688649
+21st Century Breakdown,315611299
+Like the Way I Do,1440865830
+Scars,1440825655
+The Joker,723570499
+Electric Eye,212096920
 Time Is Never Wasted (When You're Wasted All The Time),6803958718
-High On You,271868844
-Roll With It,1727215507
-Last Kiss,158051176
-Tush,882468021
-Fallen Leaves,160346639
-When You Close Your Eyes,1440782941
-November Rain,1440896193
-St. Pauli,1452531121
-Hot for Teacher,253299600
-Welcome to the Black Parade,197208607
+Easy Lover,1005850935
+Hand In Hand,49313715
+American Woman,723338394
+Hero,1479227476
+I Want You to Want Me,193204271
+Whatever Happened to the 80s,204435186
+Cats in the Cradle,1440912785
+Here I Go Again,699744046
+Not Bad for New Jersey,6763344041
+Gimme All Your Lovin',655184888
+God Damn Beautiful,6767571894
+Wheels,334812058
 Is This The Life?,6786070846
-Black Night,724424979
-Starlight,992221996
-Nothin' But a Good Time,72548003
-Under You,1682993468
-Cold Day In Hell,712950879
-Gotta Be Somebody,295233935
-Little Lies,202272697
-1987,1640745028
-Urgent,284531775
-Square Hammer,1440937567
-Heart-Shaped Box,1413921237
+Surrender,476176301
+Hell Raiser,1040963369
+Real Wild Child (Wild One),1443994800
+Teenagers,260548666
+The Power of Love,725785116
 So far away,6831689168
-Only The Dead,1590583470
-Bad Medicine,1440677674
-Join Me,267705470
-Killer Queen,1440822101
-Songs für Liam,1440779231
-I Won't Back Down,1440825623
+She Don't Know Me,1440814445
+Animal,1446010424
+The Only Thing That Looks Good on Me Is You,1440924920
+Simple Man,1434094421
+Don't Drag Me Down,201414886
+Beds Are Burning,288955173
+Calvary Drive,6790829586
+You Get What You Give,1440762717
+Satellite,288508253
+Six Ways to Sunday,725015891
+High Voltage,574124828
+Whatever You Want,1440651600
+Broken,1631442316
+Since You've Been Gone,186347723
+Give It Away,947701034
+For You,208079325
+ACES,6831702309
+Roxanne,1440883524
+Bound for Glory,1460464739
+Master of Puppets,1440875693
+Anywhere the Wind Blows,1469399221
+Who You Callin' Crazy,6820456636
+Balls To the Wall,392883764
+When the Sun Goes Down,111153718
+In The Name Of Rock'n'Roll,1807151768
+Up Around the Bend,1440956322
+God Made Radio,1640488103
+I Can't Dance,724591732
+Gypsy Road,282106215
+HELEN KELLER,6813080772
+"Bad Boys, Rag Dolls",357615055
+What I've Done,590427450
+Bark at the Moon,192826926
+This Afternoon,295233943
+Danger Zone,405600306
+I Left My License in the Future,1712101555
+The Ballroom Blitz,1040963196
+Flying Blind (feat. Myles Kennedy & The Conspirators),6813140577
+Don't Tell Me You Love Me,1440782944
+Tonight,1873280360
+Always,1423285054
+Love Is a Long Road,1440825626
+Guitar Gangsters & Cadillac Blood,285216422
+Beast of Burden,76155150
+Self Esteem,1485034811
+Rebel Yell,724348585
+Lake Ontario,6809936921
+"Bad Case Of Loving You (Doctor, Doctor)",1261024532
+Last of the American Girls,315611381
+Only Time Will Tell,313542911
+Keine Hymnen heute,1171431791
+Hard To Handle,1440810837
+Born Free,399121764
+Born In the U.S.A.,203708455
+Killing Fields,1825930765
+Rough Boy,882468038
+Weak,1463204471
+The Anthem,288051950
+Lost In Translation,6811894387
+Lovin' Every Minute of It,298192111
+Thunderstruck,574051407
+Thunder Love (feat. Phil Collen),6790396797
+Barracuda,192691055
+Here Without You,1440739980
+I Remember You,265611396
+Princess of the Night,693417973
+I Don't Care,1440560156
+Nemm mich met,724003841
+Any Way You Want It,169004107
+Bad Moon Rising,1440955834
+Burn It to the Ground,295233934
+I Wish It Would Rain Down ed),1107820626
+Feel like Home,1439662805
+One Headlight,1440842480
+Rock 'N' Roll High School,853504102
